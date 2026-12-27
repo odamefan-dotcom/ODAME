@@ -1,16 +1,22 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: GPL-2.0-or-later
+# Copyright (C) 2026 odame & AI-Claude
+# This program is free software; you can redistribute it and/or modify it under the terms of the
+# GNU General Public License as published by the Free Software Foundation; either version 2 of the
+# License, or (at your option) any later version. See the LICENSE file.
 # 💽 Cute-Mint27-MBR-GPT   odameとAI-Claude君の共同制作
 #   純正の Linux Mint 27 の ISO から「BIOS 機 = MBR・UEFI 機 = GPT」で 入れる ISO を 作る (handmade と 同じ 考え)
 #   直すのは インストーラー (live-installer) の 2 ファイル だけ: partitioning.py・installer.py
 #   Mint 27 の インストーラーは どの PC でも GPT で 作る → 古い BIOS は GPT から 起動 できない (ご本人の BIOS 機で 確かめた)
 #   BIOS 機: MBR (① EFI 513MB 0xEF ② Linux 起動の 印つき)・2 TiB 以上の ディスクは GPT の まま
 #   UEFI 機: 純正と 同じ (GPT)
+#   ver.0.1.1 (2026-12-27) 📜 GPL-2.0-or-later に した (直す 相手の live-installer と 同じ 決まり)・中身の 動きは 0.1 と 同じ
 #   ver.0.1 (2026-12-27) はじめて
-#   使い方: ダブルクリック (または python3 Cute-Mint27-MBR-GPT_v0.1.py) → ISO を えらぶ → 端末で 作る
+#   使い方: ダブルクリック (または python3 Cute-Mint27-MBR-GPT_v0.1.1.py) → ISO を えらぶ → 端末で 作る
 #   パスワードは pkexec が 1 回 聞く だけ (この ファイルにも ログにも 残らない)
 #   ログ: ~/.Cute-Management-Office/Cute-Mint27-MBR-GPT/
-APP_VERSION = "0.1"
+APP_VERSION = "0.1.1"
 import os, sys, re, shutil, subprocess, time, shlex
 
 # ---------- 🔧 インストーラーの 直し (Mint 27 の live-installer) ----------

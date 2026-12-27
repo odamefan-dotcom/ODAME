@@ -29,7 +29,7 @@ Every change is marked with `# CUTE-MBR-GPT`. `md5sum.txt` and `casper/filesyste
 ## Usage
 
 1. Download the official Linux Mint 27 ISO.
-2. Run `python3 Cute-Mint27-MBR-GPT_v0.1.py` (or double-click it).
+2. Run `python3 Cute-Mint27-MBR-GPT_v0.1.1.py` (or double-click it).
 3. Choose the ISO. A new ISO `<name>-mbrgpt.iso` is made in the same folder (15–20 minutes in a terminal).
 4. Write it to a USB stick as usual, boot, and choose **Automatic installation**.
 
@@ -45,6 +45,14 @@ Manual partitioning is unchanged: the installer keeps the table that is already 
 - ✅ BIOS computer: automatic installation → MBR (EFI fat32 + ext4 boot) → boots.
 - ⏳ UEFI computer: not tested yet (should be the same as official).
 
+## License
+
+GPL-2.0-or-later (the same as the Linux Mint live-installer it patches). See [LICENSE](LICENSE).
+
+This project only distributes the program. It does **not** distribute a modified Linux Mint ISO:
+each user downloads the official ISO and builds their own copy. "Linux Mint" is a trademark of its owners;
+this project is not affiliated with or endorsed by Linux Mint.
+
 ---
 
 ## 日本語
@@ -55,5 +63,7 @@ Manual partitioning is unchanged: the installer keeps the table that is already 
 - 直すのは インストーラーの 2 ファイル だけ。中身も 起動の しくみも 純正の ままです。
 - 使い方: ISO を えらぶ → 端末で 作る (15〜20 分) → USB に 書いて「自動インストール」。
 - BIOS 機で 実機 OK。UEFI 機は これから 確かめます。
+
+- 決まり (ライセンス): GPL-2.0-or-later (直す 相手の live-installer と 同じ)。配るのは プログラム だけで、直した ISO は 配りません。
 
 odameとAI-Claude君の共同制作
