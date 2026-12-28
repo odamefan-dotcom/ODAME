@@ -42,8 +42,13 @@ Manual partitioning is unchanged: the installer keeps the table that is already 
 
 ## Tested
 
-- ✅ BIOS computer: automatic installation → MBR (EFI fat32 + ext4 boot) → boots.
-- ⏳ UEFI computer: not tested yet (should be the same as official).
+| Computer | Result |
+|---|---|
+| ✅ BIOS computer | Automatic installation → **MBR** (① EFI fat32 ② ext4, boot flag) → boots |
+| ✅ UEFI computer (laptop, 128 GB SSD) | Automatic installation → **GPT** (① EFI System Partition 513 MB vfat ② Linux ext4) → boots |
+
+Both were checked on real computers. The partition tables were read directly from the disk after installation
+(UEFI: protective MBR 0xEE + GPT header + backup GPT found, `label: gpt`).
 
 ## License
 
@@ -62,7 +67,7 @@ this project is not affiliated with or endorsed by Linux Mint.
 - Mint 27 の インストーラーは、BIOS 機でも GPT で 作ります。古い BIOS は GPT の ディスクから 起動 できない ことが あります。
 - 直すのは インストーラーの 2 ファイル だけ。中身も 起動の しくみも 純正の ままです。
 - 使い方: ISO を えらぶ → 端末で 作る (15〜20 分) → USB に 書いて「自動インストール」。
-- BIOS 機で 実機 OK。UEFI 機は これから 確かめます。
+- 実機で 確かめ ました: BIOS 機 → MBR で 起動 OK。UEFI 機 → GPT で 起動 OK。
 
 - 決まり (ライセンス): GPL-2.0-or-later (直す 相手の live-installer と 同じ)。配るのは プログラム だけで、直した ISO は 配りません。
 
