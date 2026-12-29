@@ -41,6 +41,10 @@ I do not think good programs are born because of money.
 | Folder | What it does |
 |---|---|
 | [Cute-Mint27-MBR-GPT](Cute-Mint27-MBR-GPT/) | Linux Mint 27 ISO that installs with MBR on BIOS computers and GPT on UEFI computers |
+| [cute-USB-write](cute-USB-write/) | Make a bootable USB stick from an ISO or img file |
+| [Disk-format](Disk-format/) | Format a USB stick or disk (password confirmation) |
+| [Cute_Disk_manager](Cute_Disk_manager/) | Burn, erase and add files to CD / DVD / BD, write images |
+| [完全根こそぎログ](Nekosogi-Log/) | Read-only deep inspection of ISO, disks, archives and .deb, with logs |
 
 ---
 
